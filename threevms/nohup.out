@@ -1,0 +1,19 @@
+Hypervisor Management Tool
+
+Usage:
+  hvisor <command> [options]
+
+Commands:
+  zone start    <config.json>    Initialize an isolation zone
+  zone shutdown -id <zone_id>   Terminate a zone by ID
+  zone list                      List all active zones
+  virtio start  <virtio.json>    Activate virtio devices
+
+Options:
+  --id <zone_id>    Specify zone ID for shutdown
+  --help            Show this help message
+
+Examples:
+  Start zone:    hvisor zone start /path/to/vm.json
+  Shutdown zone: hvisor zone shutdown -id 1
+  List zones:    hvisor zone list

@@ -1,0 +1,1 @@
+2025-07-25 07:15:58 WARN  virtio.c:1016: signal_count is 0, proc_count is 0

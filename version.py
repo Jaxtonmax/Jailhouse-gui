@@ -1,0 +1,4 @@
+# Generated, DO NOT MODIFY.
+
+VERSION = 'unknown'
+BUILD_TIME = '2025-08-07 15:36:12.265761'

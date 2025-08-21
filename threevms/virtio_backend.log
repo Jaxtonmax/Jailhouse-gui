@@ -1,0 +1,38 @@
+03:33:08 [32mINFO [0m [90mvirtio.c:1086:[0m hvisor init
+03:33:08 [32mINFO [0m [90mvirtio.c:1112:[0m hvisor init okay!
+03:33:08 [32mINFO [0m [90mvirtio.c:1263:[0m debug: zone0_ipa is 50000000, zonex_ipa is 50000000, mem_size is 15000000
+03:33:08 [32mINFO [0m [90mvirtio.c:1269:[0m debug: mmap zone0_ipa is 50000000, zonex_ipa is 50000000, mem_size is 15000000 finished
+03:33:08 [32mINFO [0m [90mvirtio.c:1160:[0m debug: img is ./zone1/rootfs2.ext4
+03:33:08 [32mINFO [0m [90mvirtio.c:156:[0m create virtio device type virtio-blk, zone id 1, base addr ff9d0000, len 200, irq id 78
+03:33:08 [32mINFO [0m [90mvirtio.c:316:[0m initializing mmio registers for virtio-blk
+03:33:08 [32mINFO [0m [90mvirtio.c:174:[0m debug: vdev->base_addr is ff9d0000, vdev->len is 200, vdev->zone_id is 1, vdev->irq_id is 78
+03:33:08 [32mINFO [0m [90mvirtio.c:246:[0m Initializing virtio queue for zone:1, device type:virtio-blk
+03:33:08 [32mINFO [0m [90mvirtio.c:182:[0m debug: init_blk_dev and init_virtio_queue finished
+
+03:33:08 [32mINFO [0m [90mvirtio_blk.c:160:[0m debug: virtio_blk_init: ./zone1/rootfs2.ext4, size is 373216
+03:33:08 [32mINFO [0m [90mvirtio.c:233:[0m create virtio-blk success
+03:33:08 [32mINFO [0m [90mvirtio.c:156:[0m create virtio device type virtio-console, zone id 1, base addr ff9e0000, len 200, irq id 76
+03:33:08 [32mINFO [0m [90mvirtio.c:316:[0m initializing mmio registers for virtio-console
+03:33:08 [32mINFO [0m [90mvirtio.c:174:[0m debug: vdev->base_addr is ff9e0000, vdev->len is 200, vdev->zone_id is 1, vdev->irq_id is 76
+03:33:08 [32mINFO [0m [90mvirtio.c:246:[0m Initializing virtio queue for zone:1, device type:virtio-console
+03:33:08 [32mINFO [0m [90mvirtio_console.c:128:[0m char device redirected to /dev/pts/25
+03:33:08 [32mINFO [0m [90mvirtio.c:233:[0m create virtio-console success
+03:33:08 [32mINFO [0m [90mvirtio.c:1263:[0m debug: zone0_ipa is 65000000, zonex_ipa is 65000000, mem_size is 15000000
+03:33:08 [32mINFO [0m [90mvirtio.c:1269:[0m debug: mmap zone0_ipa is 65000000, zonex_ipa is 65000000, mem_size is 15000000 finished
+03:33:08 [32mINFO [0m [90mvirtio.c:1160:[0m debug: img is ./zone2/rootfs3.ext4
+03:33:08 [32mINFO [0m [90mvirtio.c:156:[0m create virtio device type virtio-blk, zone id 2, base addr ff9f0000, len 200, irq id 74
+03:33:08 [32mINFO [0m [90mvirtio.c:316:[0m initializing mmio registers for virtio-blk
+03:33:08 [32mINFO [0m [90mvirtio.c:174:[0m debug: vdev->base_addr is ff9f0000, vdev->len is 200, vdev->zone_id is 2, vdev->irq_id is 74
+03:33:08 [32mINFO [0m [90mvirtio.c:246:[0m Initializing virtio queue for zone:2, device type:virtio-blk
+03:33:08 [32mINFO [0m [90mvirtio.c:182:[0m debug: init_blk_dev and init_virtio_queue finished
+
+03:33:08 [32mINFO [0m [90mvirtio_blk.c:160:[0m debug: virtio_blk_init: ./zone2/rootfs3.ext4, size is 373216
+03:33:08 [32mINFO [0m [90mvirtio.c:233:[0m create virtio-blk success
+03:33:08 [32mINFO [0m [90mvirtio.c:156:[0m create virtio device type virtio-console, zone id 2, base addr ff9f1000, len 200, irq id 72
+03:33:08 [32mINFO [0m [90mvirtio.c:316:[0m initializing mmio registers for virtio-console
+03:33:08 [32mINFO [0m [90mvirtio.c:174:[0m debug: vdev->base_addr is ff9f1000, vdev->len is 200, vdev->zone_id is 2, vdev->irq_id is 72
+03:33:08 [32mINFO [0m [90mvirtio.c:246:[0m Initializing virtio queue for zone:2, device type:virtio-console
+03:33:08 [32mINFO [0m [90mvirtio_console.c:128:[0m char device redirected to /dev/pts/26
+03:33:08 [32mINFO [0m [90mvirtio.c:233:[0m create virtio-console success
+03:33:08 [33mWARN [0m [90mvirtio.c:1016:[0m signal_count is 0, proc_count is 0
+06:29:39 [33mWARN [0m [90mvirtio.c:982:[0m virtio devices will be closed

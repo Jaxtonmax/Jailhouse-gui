@@ -1,0 +1,31 @@
+{
+    "zones": [
+        {
+            "id": 2,
+            "memory_region": [
+                {
+                    "zone0_ipa": "0x65000000",
+                    "zonex_ipa": "0x65000000",
+                    "size": "0x15000000"
+                }
+            ],
+            "devices": [
+                {
+                    "type": "blk",
+                    "addr": "0xff9f0000",
+                    "len": "0x200",
+                    "irq": 74,
+                    "img": "./zone2/rootfs3.ext4",
+                    "status": "enable"
+                },
+                {
+                    "type": "console",
+                    "addr": "0xff9f1000",
+                    "len": "0x200",
+                    "irq": 72,
+                    "status": "enable"
+                }
+                ]
+        }
+    ]
+}
